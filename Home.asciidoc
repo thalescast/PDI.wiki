@@ -1,5 +1,5 @@
 # **Processamento Digital de Imagens**
-## Tarefa 1
+== Tarefa 1 ==
 
 [source, c++]
 -----------------
