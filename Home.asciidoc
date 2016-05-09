@@ -5,7 +5,7 @@ O filtro de Canny consiste em suavizar a imagem por um filtro Gaussiano, obter a
 
 Esta tarefa une os conceitos utilizados pelo detector de bordas de Canny e a técnica de Pontilhismo, que é uma técnica de pintura em que pequenas manchas, círculos ou pontos são introduzidos na imagem. 
 
-Tendo como base os dois códigos disponibilizados no site do professor, canny.cpp [http://agostinhobritojr.github.io/tutoriais/pdi/#_detec%C3%A7%C3%A3o_de_bordas_com_o_algoritmo_de_canny] e pontilhismo.cpp [http://agostinhobritojr.github.io/tutoriais/pdi/#_canny_e_a_arte_com_pontilhismo], o código foi implementado mesclando as funcionalidades de cada um deles. Foi criada uma função para a implementação do pontilhismo, seguindo a mesma ideia do código referência, onde a função circle, disponibilizada pelo OpenCV, traça círculos de raios especificados pelo usuário. Vale lembrar que antes de tudo, o filtro de Canny é aplicado utilizando a função que o próprio OpenCV fornece,  Canny,  que recebe a imagem de interesse, a matriz onde o resultado do filtro será escrito e os limiares. Por último, vale destacar que pelo filtro retornar uma imagem com bordas, em um fundo escuro, fez-se necessário  que cada pixel fosse diminuído por 255, fazendo com que a imagem ficasse clara. A imagem original e o resultado seguem logo abaixo, assim como o código. Vale lembrar que para maiores informações das funções utilizadas aqui, basta dar uma olhada no site do professor [http://agostinhobritojr.github.io/tutoriais/pdi/]
+Tendo como base os dois códigos disponibilizados no site do professor, http://agostinhobritojr.github.io/tutoriais/pdi/#_detec%C3%A7%C3%A3o_de_bordas_com_o_algoritmo_de_canny[canny.cpp] e pontilhismo.cpp [http://agostinhobritojr.github.io/tutoriais/pdi/#_canny_e_a_arte_com_pontilhismo], o código foi implementado mesclando as funcionalidades de cada um deles. Foi criada uma função para a implementação do pontilhismo, seguindo a mesma ideia do código referência, onde a função circle, disponibilizada pelo OpenCV, traça círculos de raios especificados pelo usuário. Vale lembrar que antes de tudo, o filtro de Canny é aplicado utilizando a função que o próprio OpenCV fornece,  Canny,  que recebe a imagem de interesse, a matriz onde o resultado do filtro será escrito e os limiares. Por último, vale destacar que pelo filtro retornar uma imagem com bordas, em um fundo escuro, fez-se necessário  que cada pixel fosse diminuído por 255, fazendo com que a imagem ficasse clara. A imagem original e o resultado seguem logo abaixo, assim como o código. Vale lembrar que para maiores informações das funções utilizadas aqui, basta dar uma olhada no site do professor [http://agostinhobritojr.github.io/tutoriais/pdi/]
 
 
 [source, c++]
@@ -21,35 +21,3 @@ int main(int argc, char const *argv[]) {
   nova_imagem = imagem;
 -----------------
 
-
-
-# This is an <h1> tag
-## This is an <h2> tag
-###### This is an <h6> tag
-
-
-
-
-*This text will be italic*
-_This will also be italic_
-
-**This text will be bold**
-__This will also be bold__
-
-_You **can** combine them_
-
-
-
-![GitHub Logo](/images/logo.png)
-Format: ![Alt Text](url)
-
-http://github.com - automatic!
-[GitHub](http://github.com
-
-As Kanye West said:
-
-> We're living the future so
-> the present is our past.
-
-I think you should use an
-`<addr>` element here instead.
