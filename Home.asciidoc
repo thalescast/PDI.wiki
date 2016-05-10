@@ -101,4 +101,11 @@ void pontilhismo(void){
     imwrite("cannypoints.jpg", points);
 }
 -----------------
+### Imagem original
+
+![Image orginal](https://github.com/thalescast/PDI/blob/master/Imagens/flor.jpg)
+
+### Imagem aplicando o filtro de Canny juntamente com a técnica do pontilhismo
+
+![Image processada](https://github.com/thalescast/PDI/blob/master/Imagens/cannypoints.jpg)
 
