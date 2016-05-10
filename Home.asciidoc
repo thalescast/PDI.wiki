@@ -105,5 +105,5 @@ void pontilhismo(void){
 image::https://github.com/thalescast/PDI/blob/master/Imagens/flor.jpg[Imagem original]
 
 ### Imagem processada
-https://github.com/thalescast/PDI/blob/master/Imagens/cannypoints.jpg
+image::https://github.com/thalescast/PDI/blob/master/Imagens/cannypoints.jpg[Imagem processada]
 
