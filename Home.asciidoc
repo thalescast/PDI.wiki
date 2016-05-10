@@ -103,7 +103,7 @@ void pontilhismo(void){
 -----------------
 ### Imagem original
 
-![Image orginal](https://github.com/thalescast/PDI/blob/master/Imagens/flor.jpg)
+image:Imagens/Q2.png[Figura 2]
 
 ### Imagem aplicando o filtro de Canny juntamente com a técnica do pontilhismo
 
